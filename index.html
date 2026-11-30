@@ -308,12 +308,17 @@
     <div class="container">
         <div class="products-header" style="justify-content: center; text-align: center; flex-direction: column;">
             <h2>Featured Designs (Ready for ODM)</h2>
-            <p style="color:var(--text-mid); margin-top: 10px;">Showing a small selection of our 1000+ styles. Prices shown are base prices for standard fabrics.</p>
+            <!-- 免责/动态声明 -->
+            <p style="color:var(--text-mid); margin-top: 10px; max-width: 800px; line-height: 1.6;">
+                Due to copyright and rapid updates, only a few of our latest ready-to-wear styles are showcased here. Contact us via WhatsApp to get the full PDF catalog with 1000+ designs. <br>
+                <span style="font-size: 13px; color: #888;">(Prices shown are base prices for standard fabrics).</span>
+            </p>
         </div>
         
         <div class="cat-btns">
             <button class="cat-btn active" onclick="filter('all')">All</button>
             <button class="cat-btn" onclick="filter('top')">Tops</button>
+            <button class="cat-btn" onclick="filter('pants')">Pants</button>
         </div>
 
         <div class="grid">
@@ -322,13 +327,11 @@
                 <img src="FG-001.jpg" alt="Women's ribbed cotton tank top manufacturer FG-001" loading="lazy" width="300" height="400">
                 <p>FG-001</p>
                 <div class="product-price">$4.50 - $5.50 / pc <span class="moq">MOQ 500 pcs</span></div>
-                <!-- 阶梯定价展示 -->
                 <div style="font-size: 11.5px; color: #555; margin-top: 6px; text-align: left; padding: 0 10px; line-height: 1.5; background: #f9f9f9; border-radius: 4px; padding: 5px 10px;">
                     <div style="display:flex; justify-content:space-between;"><span>500 pcs:</span> <span>$5.50</span></div>
                     <div style="display:flex; justify-content:space-between;"><span>1000 pcs:</span> <span>$4.80</span></div>
                     <div style="display:flex; justify-content:space-between;"><span>1000+ pcs:</span> <span>$4.50</span></div>
                 </div>
-                <!-- 面料、定制Logo与样品费信息 -->
                 <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
                     <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">96% Cotton / 4% Spandex</span>
                     <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Custom Embroidered Logo</span>
@@ -336,23 +339,35 @@
                 </div>
             </a>
 
-            <!-- ⭐️ 新增的 FG-002 款式 ⭐️ -->
+            <!-- 之前加的 FG-002 款式 -->
             <a class="product" data-cat="top" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample FG-002">
                 <img src="FG-002.jpg" alt="Women's polyester spandex top manufacturer FG-002" loading="lazy" width="300" height="400">
                 <p>FG-002</p>
                 <div class="product-price">$5.00 - $6.00 / pc <span class="moq">MOQ 100 pcs</span></div>
-                <!-- 阶梯定价展示 -->
                 <div style="font-size: 11.5px; color: #555; margin-top: 6px; text-align: left; padding: 0 10px; line-height: 1.5; background: #f9f9f9; border-radius: 4px; padding: 5px 10px;">
                     <div style="display:flex; justify-content:space-between;"><span>100 pcs:</span> <span>$6.00</span></div>
                     <div style="display:flex; justify-content:space-between;"><span>500 pcs:</span> <span>$5.50</span></div>
                     <div style="display:flex; justify-content:space-between;"><span>1000 pcs:</span> <span>$5.00</span></div>
                 </div>
-                <!-- 面料、定制Logo与样品费信息 -->
                 <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
                     <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">95% Polyester / 5% Spandex</span>
                     <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Custom Label Available</span>
                     <span style="color: #d9534f; font-weight: bold; background: #fdf0ef; padding: 2px 8px; border-radius: 10px; font-size: 10px;">Sample: $28 (200 RMB)</span>
                 </div>
+            </a>
+
+            <!-- ⭐️ 最新添加的 ZH-1713K 女装牛仔裤 ⭐️ -->
+            <a class="product" data-cat="pants" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Stock Jeans ZH-1713K">
+                <img src="ZH-1713K.jpg" alt="Women's jeans manufacturer ZH-1713K" loading="lazy" width="300" height="400">
+                <p>ZH-1713K</p>
+                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <!-- 标签展示：现货与尺码 -->
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">In Stock (Ready to Ship)</span>
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">US 0-8 / CN 25-30</span>
+                    <span style="background: #fff3cd; color: #856404; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Wholesale Price</span>
+                </div>
+                <span class="click-hint">Click to view gallery & details</span>
             </a>
         </div>
 
