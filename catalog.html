@@ -1,1 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-BQPVW683Z8');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <title>Full Catalog | Laien Garments</title>
+    <meta name="description" content="Browse our latest ready-to-wear styles, denim collections, and OEM/ODM services.">
+    <link rel="canonical" href="https://www.laingarments.com/catalog.html">
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.6;color:#333;background:#fff}
+        a{text-decoration:none;color:inherit}
+        img{max-width:100%;height:auto;display:block}
+        .container{max-width:1200px;margin:0 auto;padding:0 20px}
+        
+        :root{--brand-blue:#1e5bb5;--brand-blue-dark:#0d2a5c;--brand-blue-light:#e8f0fe;--text-dark:#1a1a1a;--text-mid:#555;--text-light:#666;--bg-light:#f8f9fa;--border:#e8e8e8;}
+        
+        nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
+        nav .container{display:flex;justify-content:space-between;align-items:center;height:64px}
+        .logo{font-size:20px;font-weight:700;letter-spacing:1.5px;color:var(--text-dark)}
+        .nav-links{display:flex;gap:32px;align-items:center}
+        .nav-links a{color:var(--text-mid);font-size:15px;transition:color .2s;font-weight:500}
+        .nav-links a:hover{color:var(--brand-blue)}
+        
+        .nav-cta{background:var(--brand-blue-dark);color:#fff;padding:10px 22px;border-radius:8px;font-size:14px;font-weight:500;transition:all .2s}
+        .nav-cta:hover{background:#071831;transform:translateY(-1px)}
+        
+        .nav-links a.active{color:var(--brand-blue)}
+        
+        .products{padding:80px 0;background:#fff}
+        .products-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px;flex-wrap:wrap;gap:16px}
+        .products-header h2{font-size:36px;font-weight:700;color:var(--text-dark)}
+        .cat-btns { text-align: center; margin-bottom: 30px; }
+        .cat-btn { padding: 10px 20px; margin: 5px; border: 1px solid #ddd; background: #fff; cursor: pointer; border-radius: 20px; font-size: 14px; transition: all .2s; color: var(--text-mid); }
+        .cat-btn:hover { border-color: var(--brand-blue); color: var(--brand-blue); }
+        .cat-btn.active { background: var(--brand-blue); color: #fff; border-color: var(--brand-blue); }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; max-width: 1200px; margin: 0 auto; }
+        
+        .product { background: #fff; border: 1px solid #eee; border-radius: 8px; padding: 10px; text-align: center; text-decoration: none; color: inherit; display: block; transition: all .3s; position: relative;}
+        .product:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(0,0,0,0.08); border-color: #d0d0d0; }
+        .product img { width: 100%; height: 250px; object-fit: cover; object-position: top; border-radius: 5px; display: block; }
+        .product p { margin-top: 8px; font-weight: bold; font-size: 14px; color: var(--text-dark);}
+        
+        .product-price { margin-top: 4px; font-size: 15px; font-weight: bold; color: var(--brand-blue); }
+        .product-price .moq { font-size: 11px; font-weight: normal; color: var(--text-mid); display: block; margin-top: 2px; }
+        
+        .click-hint { display: block; font-size: 11px; color: #999; margin-top: 6px; opacity: 0; transition: opacity 0.3s; }
+        .product:hover .click-hint { opacity: 1; color: var(--brand-blue); font-weight: 600;}
+
+        footer{background:var(--text-dark);color:#ccc;padding:50px 0 30px;text-align:center;font-size:13px}
+        footer a{color:#ccc;margin:0 16px;font-size:13px;transition:color .2s}
+        footer a:hover{color:#fff}
+        .footer-brand{font-size:18px;font-weight:700;color:#fff;margin-bottom:12px;letter-spacing:1px}
+
+        @media screen and (max-width: 768px) {
+            .container { padding: 0 15px; }
+            .logo { font-size: 16px; letter-spacing: 1px; }
+            .nav-links { display: none; }
+            .nav-cta { padding: 6px 8px; font-size: 11px; display: block; position: absolute; right: 15px;}
+            .section-title { font-size: 28px; }
+            .grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+            .product { padding: 5px; }
+            .product img { height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <div class="container">
+        <a href="index.html" class="logo">LAIEN GARMENTS</a>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="catalog.html" class="active">Full Catalog</a>
+            <a href="index.html#process">Process</a>
+            <a href="blog-low-moq-manufacturer.html">Blog</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="nav-cta">Get a Quote</a>
+        </div>
+    </div>
+</nav>
+
+<section class="products" id="products">
+    <div class="container">
+        <div class="products-header" style="justify-content: center; text-align: center; flex-direction: column;">
+            <h2>Full Catalog (Latest Styles)</h2>
+            <p style="color:var(--text-mid); margin-top: 10px; max-width: 800px; line-height: 1.6;">
+                Showing our latest ready-to-wear styles. Contact us via WhatsApp to get the full PDF catalog with 1000+ designs. <br>
+                <span style="font-size: 13px; color: #888;">(Prices shown are base prices for standard fabrics).</span>
+            </p>
+        </div>
+        
+        <div class="cat-btns">
+            <button class="cat-btn active" onclick="filter('all')">All</button>
+            <button class="cat-btn" onclick="filter('top')">Tops</button>
+            <button class="cat-btn" onclick="filter('dress')">Dresses</button>
+            <button class="cat-btn" onclick="filter('pants')">Pants</button>
+        </div>
+
+        <div class="grid">
+            <!-- FG-001 -->
+            <a class="product" data-cat="top" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample FG-001">
+                <img src="FG-001.jpg" alt="Women's ribbed cotton tank top manufacturer FG-001" loading="lazy" width="300" height="400">
+                <p>FG-001</p>
+                <div class="product-price">$4.50 - $5.50 / pc <span class="moq">MOQ 500 pcs</span></div>
+                <div style="font-size: 11.5px; color: #555; margin-top: 6px; text-align: left; padding: 0 10px; line-height: 1.5; background: #f9f9f9; border-radius: 4px; padding: 5px 10px;">
+                    <div style="display:flex; justify-content:space-between;"><span>500 pcs:</span> <span>$5.50</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>1000 pcs:</span> <span>$4.80</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>1000+ pcs:</span> <span>$4.50</span></div>
+                </div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">96% Cotton / 4% Spandex</span>
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Custom Embroidered Logo</span>
+                    <span style="color: #d9534f; font-weight: bold; background: #fdf0ef; padding: 2px 8px; border-radius: 10px; font-size: 10px;">Sample: $21 (150 RMB)</span>
+                </div>
+            </a>
+
+            <!-- FG-002 -->
+            <a class="product" data-cat="top" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample FG-002">
+                <img src="FG-002.jpg" alt="Women's striped off-shoulder top manufacturer FG-002" loading="lazy" width="300" height="400">
+                <p>FG-002</p>
+                <div class="product-price">$5.00 - $6.00 / pc <span class="moq">MOQ 100 pcs</span></div>
+                <div style="font-size: 11.5px; color: #555; margin-top: 6px; text-align: left; padding: 0 10px; line-height: 1.5; background: #f9f9f9; border-radius: 4px; padding: 5px 10px;">
+                    <div style="display:flex; justify-content:space-between;"><span>100 pcs:</span> <span>$6.00</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>500 pcs:</span> <span>$5.50</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>1000 pcs:</span> <span>$5.00</span></div>
+                </div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">95% Polyester / 5% Spandex</span>
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Custom Label Available</span>
+                    <span style="color: #d9534f; font-weight: bold; background: #fdf0ef; padding: 2px 8px; border-radius: 10px; font-size: 10px;">Sample: $28 (200 RMB)</span>
+                </div>
+            </a>
+
+            <!-- ZUO-02 -->
+            <a class="product" data-cat="dress" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample ZUO-02">
+                <img src="zuo-02.jpg" alt="Women's satin dress manufacturer ZUO-02" loading="lazy" width="300" height="400">
+                <p>ZUO-02</p>
+                <div class="product-price">$5.50 / pc <span class="moq">MOQ 100 pcs</span></div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">Satin Fabric</span>
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Wholesale Price</span>
+                    <span style="color: #d9534f; font-weight: bold; background: #fdf0ef; padding: 2px 8px; border-radius: 10px; font-size: 10px;">Sample Fee Available on Request</span>
+                </div>
+                <span class="click-hint">Click to view gallery & details</span>
+            </a>
+
+            <!-- ZH-1713K -->
+            <a class="product" data-cat="pants" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Stock Jeans ZH-1713K">
+                <img src="ZH-1713K.jpg" alt="Women's jeans manufacturer ZH-1713K" loading="lazy" width="300" height="400">
+                <p>ZH-1713K</p>
+                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">In Stock (Ready to Ship)</span>
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">US 0-8 / CN 25-30</span>
+                    <span style="background: #fff3cd; color: #856404; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Wholesale Price</span>
+                </div>
+                <span class="click-hint">Click to view gallery & details</span>
+            </a>
+
+            <!-- ZH-1770 -->
+            <a class="product" data-cat="pants" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Stock Jeans ZH-1770">
+                <img src="ZH-1770.jpg" alt="Women's jeans manufacturer ZH-1770" loading="lazy" width="300" height="400">
+                <p>ZH-1770</p>
+                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">In Stock (Ready to Ship)</span>
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">US 0-8 / CN 25-30</span>
+                    <span style="background: #fff3cd; color: #856404; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Wholesale Price</span>
+                </div>
+                <span class="click-hint">Click to view gallery & details</span>
+            </a>
+
+            <!-- ZH-1613D -->
+            <a class="product" data-cat="pants" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Stock Jeans ZH-1613D">
+                <img src="ZH-1613D.jpg" alt="Women's jeans manufacturer ZH-1613D" loading="lazy" width="300" height="400">
+                <p>ZH-1613D</p>
+                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">In Stock (Ready to Ship)</span>
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">US 0-8 / CN 25-30</span>
+                    <span style="background: #fff3cd; color: #856404; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Wholesale Price</span>
+                </div>
+                <span class="click-hint">Click to view gallery & details</span>
+            </a>
+
+            <!-- FG-003 -->
+            <a class="product" data-cat="top" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample FG-003">
+                <img src="FG-003.jpg" onerror="this.style.display='none'; this.parentElement.insertAdjacentHTML('afterbegin', '<div style=\'width:100%; height:250px; background:#f4f4f4; display:flex; align-items:center; justify-content:center; color:#aaa; font-size:14px; border-radius:5px; border:1px dashed #ddd;\'>Photo Coming Soon</div>');" alt="Women's striped long sleeve top manufacturer FG-003" loading="lazy" width="300" height="400">
+                <p>FG-003</p>
+                <div class="product-price">$5.50 - $6.50 / pc <span class="moq">MOQ 100 pcs</span></div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">Cotton Blend</span>
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Casual Style</span>
+                </div>
+                <span class="click-hint">Click to view gallery & details</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container" style="max-width:1200px">
+        <div class="footer-brand">LAIEN GARMENTS</div>
+        <p style="margin-bottom:16px">Women's Clothing OEM & ODM Manufacturer · Ready-to-Wear Wholesale · Own Factory in Guangzhou</p>
+        <p>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="catalog.html">Full Catalog</a>
+            <a href="index.html#process">Process</a>
+            <a href="blog-low-moq-manufacturer.html">Blog</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="legal.html">Privacy Policy</a>
+            <a href="legal.html">Return & Shipping Policy</a>
+        </p>
+        <p style="margin-top:24px;color:#888;font-size:14px;margin-bottom:12px;">📞 WhatsApp: +86 135 3448 9365 | WeChat: +86 175 5135 0093</p>
+        <p style="margin-top:0;color:#888">© <script>document.write(new Date().getFullYear())</script> Laien Garments. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    function filter(cat) {
+        var items = document.querySelectorAll('.product');
+        items.forEach(function(item) {
+            if (cat === 'all' || item.getAttribute('data-cat') === cat) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = 'none';
+            }
+        });
+        var btns = document.querySelectorAll('.cat-btn');
+        btns.forEach(function(btn) { btn.classList.remove('active'); });
+        if (event && event.target) {
+            event.target.classList.add('active');
+        }
+    }
+</script>
+
+</body>
+</html>
