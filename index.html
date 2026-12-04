@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
+    <!-- 修复点 1：将 async 修改为 async="async" -->
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -12,7 +13,7 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- 原版 SEO 标签，绝对不动 -->
+    <!-- 保持你的中文标题不要动，这是你的流量来源 -->
     <title>中国女装服装制造商 | OEM/ODM 工厂 | Laien Garments</title>
     <meta name="description" content="Laien Garments is a leading women's clothing manufacturer in Guangzhou, China. We offer OEM (custom from your tech pack), ODM (modify our 1000+ designs), and ready-to-wear wholesale. Low MOQ, factory-direct.">
     <meta name="keywords" content="China Women's Clothing Manufacturer, OEM Factory, ODM Manufacturer, Guangzhou Apparel Factory, Wholesale Women's Clothing, 中国女装服装制造商, OEM/ODM 工厂, 莱恩服装, 广州女装工厂">
@@ -51,7 +52,7 @@
         nav{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
         nav .container{display:flex;justify-content:space-between;align-items:center;height:64px}
         .logo{font-size:20px;font-weight:700;letter-spacing:1.5px;color:var(--text-dark)}
-        .nav-links{display:flex;gap:24px;align-items:center}
+        .nav-links{display:flex;gap:32px;align-items:center}
         .nav-links a{color:var(--text-mid);font-size:15px;transition:color .2s;font-weight:500}
         .nav-links a:hover{color:var(--brand-blue)}
         
@@ -60,32 +61,10 @@
         
         .nav-links a.active{color:var(--brand-blue)}
         
-        .hero{background:linear-gradient(135deg, #1e5bb5 0%, #0d2a5c 100%);padding:80px 0 60px;text-align:center;color:#ffffff;position:relative;overflow:hidden}
-        .hero h1{font-size:48px;font-weight:700;margin-bottom:20px;letter-spacing:-1.5px;line-height:1.15;position:relative;color:#ffffff}
+        .hero{background:linear-gradient(135deg, #1e5bb5 0%, #0d2a5c 100%);padding:100px 0 80px;text-align:center;color:#ffffff;position:relative;overflow:hidden}
+        .hero h1{font-size:52px;font-weight:700;margin-bottom:20px;letter-spacing:-1.5px;line-height:1.15;position:relative;color:#ffffff}
         
         .hero p{font-size:18px;color:rgba(255, 255, 255, 0.95);margin-bottom:30px;max-width:680px;margin-left:auto;margin-right:auto;position:relative}
-        
-        /* 物流横幅 */
-        .logistics-banner {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 24px;
-            background: rgba(255, 255, 255, 0.1);
-            border: 2px solid #d4af37; 
-            border-radius: 12px;
-            padding: 15px 30px;
-            margin: 0 auto 35px;
-            font-size: 18px;
-            color: #fff;
-            font-weight: 700;
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
-            flex-wrap: wrap;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-        }
-        .logistics-item { display: flex; align-items: center; gap: 10px; }
-        .logistics-item span { color: #f7e3a1; }
-
         .hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative}
         
         .trust-badges { display: flex; justify-content: center; gap: 24px; margin-bottom: 35px; position: relative; flex-wrap: wrap;}
@@ -101,6 +80,7 @@
         .stats-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:40px;text-align:center}
         .stat-number{font-size:40px;font-weight:700;margin-bottom:6px;color:var(--brand-blue)}
         .stat-label{color:var(--text-mid);font-size:14px;text-transform:uppercase;letter-spacing:0.5px;font-weight:600}
+        @media(max-width:768px){.stats-grid{grid-template-columns:repeat(3,1fr);gap:32px}}
 
         .services{padding:80px 0;background:var(--bg-light)}
         .section-title{text-align:center;font-size:36px;margin-bottom:14px;color:var(--text-dark);font-weight:700}
@@ -112,6 +92,7 @@
         .service-card:hover .service-icon{background:var(--brand-blue);color:#fff}
         .service-card h3{font-size:18px;margin-bottom:10px;color:var(--text-dark);font-weight:600}
         .service-card p{color:var(--text-mid);font-size:14.5px;line-height:1.7}
+        @media(max-width:768px){.services-grid{grid-template-columns:1fr}}
 
         .products{padding:50px 0;background:#fff}
         .products-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px;flex-wrap:wrap;gap:16px}
@@ -122,7 +103,7 @@
         .cat-btn.active { background: var(--brand-blue); color: #fff; border-color: var(--brand-blue); }
         .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; max-width: 1200px; margin: 0 auto; }
         
-        .product { background: #fff; border: 1px solid #eee; border-radius: 8px; padding: 10px; text-align: center; text-decoration: none; color: inherit; display: block; transition: all .3s; position: relative; cursor:pointer;}
+        .product { background: #fff; border: 1px solid #eee; border-radius: 8px; padding: 10px; text-align: center; text-decoration: none; color: inherit; display: block; transition: all .3s; position: relative;}
         .product:hover { transform: translateY(-5px); box-shadow: 0 10px 24px rgba(0,0,0,0.08); border-color: #d0d0d0; }
         .product img { width: 100%; height: 250px; object-fit: cover; object-position: top; border-radius: 5px; display: block; }
         .product p { margin-top: 8px; font-weight: bold; font-size: 14px; color: var(--text-dark);}
@@ -141,6 +122,7 @@
         .process-step:hover .step-num{background:var(--brand-blue);color:#fff;border-color:var(--brand-blue)}
         .process-step h4{font-size:15px;margin-bottom:8px;color:var(--text-dark);font-weight:600}
         .process-step p{color:var(--text-mid);font-size:13px;line-height:1.6}
+        @media(max-width:768px){.process-grid{flex-direction:column;gap:32px}.process-grid::before{display:none}}
 
         .inquiry{padding:80px 0;background:#fff}
         .inquiry-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
@@ -216,16 +198,10 @@
             transition: all 0.3s ease;
         }
 
-        .wa-top-left-btn:hover { transform: scale(1.05); background-color: #20b858; }
-
-        /* 产品大图弹窗 */
-        #imageModal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:99999; justify-content:center; align-items:center; flex-direction:column; }
-        #modalImg { max-width:90%; max-height:75vh; object-fit:contain; border-radius: 8px;}
-        .modal-close { position:absolute; top:20px; right:30px; color:#fff; font-size:40px; cursor:pointer; font-weight:bold; }
-        .modal-nav { position:absolute; top:50%; transform:translateY(-50%); color:#fff; font-size:40px; cursor:pointer; padding:20px; user-select:none;}
-        .modal-prev { left:20px; }
-        .modal-next { right:20px; }
-        .modal-actions { margin-top: 20px; display:flex; gap:15px; }
+        .wa-top-left-btn:hover {
+            transform: scale(1.05);
+            background-color: #20b858;
+        }
 
         @media screen and (max-width: 768px) {
             body { padding: 0; }
@@ -237,9 +213,6 @@
             .nav-cta { padding: 6px 8px; font-size: 11px; display: block; position: absolute; right: 15px;}
             .hero h1 { font-size: 32px; }
             .hero p { font-size: 15px; padding: 0 10px; }
-            
-            .logistics-banner { flex-direction: column; gap: 10px; padding: 15px; font-size: 15px; }
-
             .trust-badges { gap: 10px; margin-bottom: 25px; }
             .trust-badge { font-size: 12px; padding: 4px 10px; }
             .section-title { font-size: 28px; }
@@ -248,7 +221,14 @@
             .product img { height: 200px; }
             .qr-container { display: none !important; }
             
-            .wa-top-left-btn { top: auto; bottom: 100px; left: 20px; font-size: 14px; padding: 10px 20px; z-index: 1000; }
+            .wa-top-left-btn {
+                top: auto;
+                bottom: 100px;
+                left: 20px;
+                font-size: 14px;
+                padding: 10px 20px;
+                z-index: 1000;
+            }
         }
     </style>
 </head>
@@ -261,7 +241,6 @@
             <a href="index.html" class="active">Home</a>
             <a href="services.html">Services</a>
             <a href="catalog.html">Full Catalog</a>
-            <a href="https://bridal.laingarments.com" target="_blank" style="color: #b8962e; font-weight: 700;">Bridal & Evening</a>
             <a href="index.html#process">Process</a>
             <a href="blog-low-moq-manufacturer.html">Blog</a>
             <a href="about.html">About</a>
@@ -275,12 +254,6 @@
         <h1>Women's Clothing OEM/ODM Manufacturer in China</h1>
         <p>Laien Garments is a vertically integrated apparel factory in Guangzhou. We offer complete OEM production from your tech packs, ODM services to customize our 1000+ designs, and ready-to-wear wholesale. No middlemen, direct factory pricing.</p>
         
-        <div class="logistics-banner">
-            <div class="logistics-item">✈️ <span>Global Door-to-Door Delivery</span></div>
-            <div class="logistics-item">🛃 <span>Double Customs Clearance</span></div>
-            <div class="logistics-item">💰 <span>Tax Included for Select Countries</span></div>
-        </div>
-
         <div class="trust-badges">
             <div class="trust-badge">🏭 Verified Factory</div>
             <div class="trust-badge">📦 Low MOQ (100 pcs)</div>
@@ -344,66 +317,40 @@
         <div class="cat-btns">
             <button class="cat-btn active" onclick="filter('all')">All</button>
             <button class="cat-btn" onclick="filter('top')">Tops</button>
-            <button class="cat-btn" onclick="filter('dress')">Dresses / Sets</button>
-            <button class="cat-btn" onclick="filter('pants')">Pants</button>
         </div>
 
         <div class="grid">
-            <!-- 新增：缎面款式 A01292 (SU01) -->
-            <div class="product" data-cat="dress" onclick="openModal('A01292', ['A01292.jpg', 'A01292-2.jpg', 'A01292-3.jpg'], 'A01292 (SU01)', '$6.80', '100 pcs')">
-                <img src="A01292.jpg" alt="Premium Satin Set A01292" loading="lazy">
-                <p>A01292 (SU01)</p>
-                <div class="product-price">$6.80 / pc <span class="moq">MOQ 100 pcs</span></div>
-                <span class="click-hint">Click to view 3 images</span>
-            </div>
-
-            <!-- FG-001 -->
-            <div class="product" data-cat="top" onclick="openModal('FG-001', ['FG-001.jpg'], 'FG-001', '$4.50 - $5.50', '500 pcs')">
-                <img src="FG-001.jpg" alt="Women's ribbed cotton tank top FG-001" loading="lazy">
+            <a class="product" data-cat="top" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample FG-001">
+                <img src="FG-001.jpg" alt="Women's ribbed cotton tank top manufacturer FG-001" loading="lazy" width="300" height="400">
                 <p>FG-001</p>
                 <div class="product-price">$4.50 - $5.50 / pc <span class="moq">MOQ 500 pcs</span></div>
-                <span class="click-hint">Click to view details</span>
-            </div>
+                <div style="font-size: 11.5px; color: #555; margin-top: 6px; text-align: left; padding: 0 10px; line-height: 1.5; background: #f9f9f9; border-radius: 4px; padding: 5px 10px;">
+                    <div style="display:flex; justify-content:space-between;"><span>500 pcs:</span> <span>$5.50</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>1000 pcs:</span> <span>$4.80</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>1000+ pcs:</span> <span>$4.50</span></div>
+                </div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">96% Cotton / 4% Spandex</span>
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Custom Embroidered Logo</span>
+                    <span style="color: #d9534f; font-weight: bold; background: #fdf0ef; padding: 2px 8px; border-radius: 10px; font-size: 10px;">Sample: $21 (150 RMB)</span>
+                </div>
+            </a>
 
-            <!-- FG-002 -->
-            <div class="product" data-cat="top" onclick="openModal('FG-002', ['FG-002.jpg'], 'FG-002', '$5.00 - $6.00', '100 pcs')">
-                <img src="FG-002.jpg" alt="Women's striped off-shoulder top FG-002" loading="lazy">
+            <a class="product" data-cat="top" href="mailto:shawnlin@laingarments.com?subject=Inquiry for Sample FG-002">
+                <img src="FG-002.jpg" alt="Women's polyester spandex top manufacturer FG-002" loading="lazy" width="300" height="400">
                 <p>FG-002</p>
                 <div class="product-price">$5.00 - $6.00 / pc <span class="moq">MOQ 100 pcs</span></div>
-                <span class="click-hint">Click to view details</span>
-            </div>
-
-            <!-- ZUO-02 -->
-            <div class="product" data-cat="dress" onclick="openModal('ZUO-02', ['zuo-02.jpg'], 'ZUO-02', '$5.50', '100 pcs')">
-                <img src="zuo-02.jpg" alt="Women's satin dress ZUO-02" loading="lazy">
-                <p>ZUO-02</p>
-                <div class="product-price">$5.50 / pc <span class="moq">MOQ 100 pcs</span></div>
-                <span class="click-hint">Click to view details</span>
-            </div>
-
-            <!-- ZH-1713K -->
-            <div class="product" data-cat="pants" onclick="openModal('ZH-1713K', ['ZH-1713K.jpg'], 'ZH-1713K', '$16.00', '200 pcs')">
-                <img src="ZH-1713K.jpg" alt="Women's jeans ZH-1713K" loading="lazy">
-                <p>ZH-1713K</p>
-                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
-                <span class="click-hint">Click to view details</span>
-            </div>
-
-            <!-- ZH-1770 -->
-            <div class="product" data-cat="pants" onclick="openModal('ZH-1770', ['ZH-1770.jpg'], 'ZH-1770', '$16.00', '200 pcs')">
-                <img src="ZH-1770.jpg" alt="Women's jeans ZH-1770" loading="lazy">
-                <p>ZH-1770</p>
-                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
-                <span class="click-hint">Click to view details</span>
-            </div>
-
-            <!-- ZH-1613D -->
-            <div class="product" data-cat="pants" onclick="openModal('ZH-1613D', ['ZH-1613D.jpg'], 'ZH-1613D', '$16.00', '200 pcs')">
-                <img src="ZH-1613D.jpg" alt="Women's jeans ZH-1613D" loading="lazy">
-                <p>ZH-1613D</p>
-                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
-                <span class="click-hint">Click to view details</span>
-            </div>
+                <div style="font-size: 11.5px; color: #555; margin-top: 6px; text-align: left; padding: 0 10px; line-height: 1.5; background: #f9f9f9; border-radius: 4px; padding: 5px 10px;">
+                    <div style="display:flex; justify-content:space-between;"><span>100 pcs:</span> <span>$6.00</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>500 pcs:</span> <span>$5.50</span></div>
+                    <div style="display:flex; justify-content:space-between;"><span>1000 pcs:</span> <span>$5.00</span></div>
+                </div>
+                <div style="margin-top: 8px; font-size: 11px; color: #888; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; align-items: center;">
+                    <span style="background: #f0f0f0; padding: 2px 6px; border-radius: 4px;">95% Polyester / 5% Spandex</span>
+                    <span style="background: #e8f0fe; color: #1e5bb5; padding: 2px 6px; border-radius: 4px; font-weight: bold;">Custom Label Available</span>
+                    <span style="color: #d9534f; font-weight: bold; background: #fdf0ef; padding: 2px 8px; border-radius: 10px; font-size: 10px;">Sample: $28 (200 RMB)</span>
+                </div>
+            </a>
         </div>
 
         <div style="text-align: center; margin-top: 50px; background: #f8f9fa; padding: 40px 20px; border-radius: 16px; border: 1px solid var(--border);">
@@ -423,7 +370,8 @@
     <h2 style="font-size: 2em; margin-bottom: 20px;">Our Factory</h2>
     <p style="margin-bottom: 30px; color: var(--text-mid);">Authentic video of our production line. We welcome factory audits. Factory size: 1,000 sqm | Staff: 50+ workers.</p>
     <div style="display: flex; justify-content: center; margin-top: 20px;">
-        <iframe width="80%" height="450" src="https://www.youtube.com/embed/L7gFldHtffs" title="Factory Tour" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);"></iframe>
+        <!-- 修复点 2：将 allowfullscreen 修改为 allowfullscreen="true" -->
+        <iframe width="80%" height="450" src="https://www.youtube.com/embed/L7gFldHtffs" title="Factory Tour" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true" loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);"></iframe>
     </div>
 </section>
 
@@ -591,7 +539,6 @@
             <a href="index.html">Home</a>
             <a href="services.html">Services</a>
             <a href="catalog.html">Full Catalog</a>
-            <a href="https://bridal.laingarments.com" target="_blank">Bridal & Evening</a>
             <a href="index.html#process">Process</a>
             <a href="blog-low-moq-manufacturer.html">Blog</a>
             <a href="about.html">About</a>
@@ -630,18 +577,6 @@
             <button class="kefu-copy" onclick="copyWechat('17551350093')">📋 WeChat: 17551350093</button>
             <p style="margin-top:12px;font-size:12px;color:#666">No WeChat on desktop? Scan with your phone</p>
         </div>
-    </div>
-</div>
-
-<!-- 产品大图弹窗 -->
-<div id="imageModal">
-    <span class="modal-close" onclick="closeModal()">&times;</span>
-    <span class="modal-nav modal-prev" onclick="changeModalImg(-1)">&#10094;</span>
-    <img id="modalImg" src="" alt="Product Detail">
-    <span class="modal-nav modal-next" onclick="changeModalImg(1)">&#10095;</span>
-    <div class="modal-actions">
-        <a id="modalEmail" href="" class="btn btn-dark" style="padding: 12px 24px; font-size: 12px;">Email Inquiry</a>
-        <a id="modalWa" href="" target="_blank" class="btn" style="background:#25D366; color:#fff; padding: 12px 24px; font-size: 12px; border:none;">WhatsApp</a>
     </div>
 </div>
 
@@ -717,59 +652,6 @@
             event.target.classList.add('active');
         }
     }
-
-    // --- 模态框及图片轮播逻辑 ---
-    let currentImgs = [];
-    let currentImgIndex = 0;
-    let currentCode = '';
-
-    function openModal(code, imgs, name, price, moq) {
-        currentCode = code;
-        currentImgs = imgs;
-        currentImgIndex = 0;
-        
-        const modal = document.getElementById('imageModal');
-        const modalImg = document.getElementById('modalImg');
-        const emailBtn = document.getElementById('modalEmail');
-        const waBtn = document.getElementById('modalWa');
-        
-        modalImg.src = imgs[0];
-        
-        const prevBtn = document.querySelector('.modal-prev');
-        const nextBtn = document.querySelector('.modal-next');
-        if (imgs.length <= 1) {
-            prevBtn.style.display = 'none';
-            nextBtn.style.display = 'none';
-        } else {
-            prevBtn.style.display = 'block';
-            nextBtn.style.display = 'block';
-        }
-
-        const subject = encodeURIComponent(`Inquiry for Style ${code}`);
-        const body = encodeURIComponent(`Hi, I am interested in style ${code} (${price}, MOQ ${moq}). Please send me more details.`);
-        emailBtn.href = `mailto:shawnlin@laingarments.com?subject=${subject}&body=${body}`;
-        
-        const waText = encodeURIComponent(`Hi, I am interested in style ${code}. Please confirm availability and shipping to my country.`);
-        waBtn.href = `https://wa.me/8613534489365?text=${waText}`;
-
-        modal.style.display = 'flex';
-        document.body.style.overflow = 'hidden';
-    }
-
-    function closeModal() {
-        document.getElementById('imageModal').style.display = 'none';
-        document.body.style.overflow = '';
-    }
-
-    function changeModalImg(dir) {
-        if (currentImgs.length <= 1) return;
-        currentImgIndex = (currentImgIndex + dir + currentImgs.length) % currentImgs.length;
-        document.getElementById('modalImg').src = currentImgs[currentImgIndex];
-    }
-
-    document.getElementById('imageModal').addEventListener('click', function(e) {
-        if (e.target === this) closeModal();
-    });
 </script>
 
 <script type="text/javascript">
@@ -782,6 +664,149 @@ s1.charset='UTF-8';
 s1.setAttribute('crossorigin','*');
 s0.parentNode.insertBefore(s1,s0);
 })();
+</script>
+
+<div id="imageModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); z-index:99999; justify-content:center; align-items:center; flex-direction:column;">
+    <span onclick="closeModal()" style="position:absolute; top:20px; right:30px; color:#fff; font-size:40px; cursor:pointer; font-weight:bold; line-height:1;">&times;</span>
+    <img id="modalImg" src="" style="max-width:90%; max-height:65%; object-fit:contain; border-radius:8px; box-shadow:0 10px 30px rgba(0,0,0,0.5);">
+    
+    <div style="background: rgba(255,255,255,0.1); padding: 15px 30px; border-radius: 8px; margin-top: 15px; text-align: center; max-width: 600px; color: #eee;">
+        <p style="font-size: 15px; margin-bottom: 8px; font-weight: bold; color: #fff;">Wholesale Pricing Details:</p>
+        <p style="font-size: 13px; line-height: 1.6;">
+            The listed price is a <strong>base price (Ex-works Guangzhou)</strong> for standard fabrics at 100 pcs. <br>
+            Final price depends on fabric choice, custom printing/embroidery, and order quantity. <br>
+            <em>*Shipping cost & taxes are quoted separately.</em>
+        </p>
+    </div>
+
+    <div style="display: flex; gap: 15px; margin-top: 20px; flex-wrap: wrap; justify-content: center;">
+        <a id="modalInquiry" href="" style="background:var(--brand-blue-dark); color:#fff; padding:14px 28px; border-radius:8px; text-decoration:none; font-weight:bold; font-size:16px; transition: background 0.2s;">Email Inquiry</a>
+        <a id="modalWhatsApp" href="" target="_blank" style="background:#25D366; color:#fff; padding:14px 28px; border-radius:8px; text-decoration:none; font-weight:bold; font-size:16px; transition: background 0.2s; display: flex; align-items: center; gap: 8px;">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+        </a>
+    </div>
+</div>
+
+<script>
+document.querySelectorAll('.product').forEach(item => {
+    item.addEventListener('click', function(e) {
+        e.preventDefault(); 
+        const mainImgSrc = this.querySelector('img').src;
+        const productName = this.querySelector('p').innerText;
+        const mailtoLink = this.getAttribute('href');
+        
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImg');
+        const modalInquiry = document.getElementById('modalInquiry');
+        const modalWhatsApp = document.getElementById('modalWhatsApp');
+        
+        modalImg.src = mainImgSrc; 
+        modalInquiry.href = mailtoLink; 
+        modalWhatsApp.href = `https://wa.me/8613534489365?text=Hi, I am interested in style ${productName}. Could you send me the exact price and details?`;
+        
+        modal.style.display = 'flex'; 
+        document.body.style.overflow = 'hidden'; 
+
+        const oldNav = document.getElementById('img-nav');
+        if (oldNav) oldNav.remove();
+
+        const getVariantUrl = (src, suffix) => {
+            return src.replace(/\.(jpg|jpeg|png|webp)(\?.*)?$/i, `${suffix}.$1$2`);
+        };
+
+        const possibleImages = [
+            mainImgSrc, 
+            getVariantUrl(mainImgSrc, '-2'),
+            getVariantUrl(mainImgSrc, '-3'),
+            getVariantUrl(mainImgSrc, '-back')
+        ];
+
+        let currentIndex = 0;
+        const validImages = [];
+
+        let checkedCount = 0;
+        possibleImages.forEach((src, index) => {
+            const img = new Image();
+            img.src = src;
+            img.onload = function() {
+                validImages.push({src: src, originalIndex: index});
+                checkedCount++;
+                if (validImages.length > 1 && !document.getElementById('img-nav') && checkedCount === possibleImages.length) {
+                    createNavButtons();
+                }
+            };
+            img.onerror = function() {
+                checkedCount++;
+                if (validImages.length > 1 && !document.getElementById('img-nav') && checkedCount === possibleImages.length) {
+                    createNavButtons();
+                }
+            };
+        });
+
+        function createNavButtons() {
+            if (validImages.length <= 1) return;
+
+            const navDiv = document.createElement('div');
+            navDiv.id = 'img-nav';
+            navDiv.style.cssText = 'position: absolute; top: 45%; width: 100%; display: flex; justify-content: space-between; padding: 0 20px; box-sizing: border-box; pointer-events: none;';
+            navDiv.innerHTML = `
+                <button onclick="event.stopPropagation(); prevImage(event)" style="pointer-events: auto; background: rgba(255,255,255,0.8); border: none; width: 50px; height: 50px; border-radius: 50%; font-size: 24px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">&lt;</button>
+                <button onclick="event.stopPropagation(); nextImage(event)" style="pointer-events: auto; background: rgba(255,255,255,0.8); border: none; width: 50px; height: 50px; border-radius: 50%; font-size: 24px; cursor: pointer; font-weight: bold; box-shadow: 0 4px 10px rgba(0,0,0,0.2);">&gt;</button>
+            `;
+            modal.appendChild(navDiv);
+
+            window.prevImage = function(e) {
+                e.stopPropagation();
+                currentIndex = (currentIndex - 1 + validImages.length) % validImages.length;
+                modalImg.src = validImages[currentIndex].src;
+            };
+            window.nextImage = function(e) {
+                e.stopPropagation();
+                currentIndex = (currentIndex + 1) % validImages.length;
+                modalImg.src = validImages[currentIndex].src;
+            };
+        }
+    });
+});
+
+function closeModal() {
+    document.getElementById('imageModal').style.display = 'none';
+    document.body.style.overflow = '';
+    const oldNav = document.getElementById('img-nav');
+    if (oldNav) oldNav.remove();
+}
+
+document.getElementById('imageModal').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+});
+</script>
+
+<div id="cookie-banner" style="display:none; position:fixed; bottom:0; left:0; width:100%; background:#1a1a1a; color:#fff; padding:15px 20px; z-index:99999; text-align:center; font-size:14px; box-shadow:0 -4px 10px rgba(0,0,0,0.1); line-height: 1.5;">
+    <span style="display:inline-block; margin-bottom: 8px;">We use cookies to improve your experience. By continuing to visit this site you agree to our use of cookies. </span>
+    <a href="legal.html" style="color:#a8c7fa; text-decoration:underline; margin:0 5px;">Learn more</a>
+    <div style="margin-top: 10px;">
+        <button onclick="acceptCookies()" style="background:var(--brand-blue-dark); color:#fff; border:none; padding:8px 24px; border-radius:4px; margin: 0 5px; cursor:pointer; font-weight:bold; font-family:inherit;">Accept</button>
+        <button onclick="rejectCookies()" style="background:transparent; color:#ccc; border:1px solid #ccc; padding:8px 24px; border-radius:4px; margin: 0 5px; cursor:pointer; font-family:inherit;">Reject</button>
+    </div>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        if (!localStorage.getItem('cookieConsent')) {
+            document.getElementById('cookie-banner').style.display = 'block';
+        }
+    });
+
+    function acceptCookies() {
+        localStorage.setItem('cookieConsent', 'accepted');
+        document.getElementById('cookie-banner').style.display = 'none';
+    }
+
+    function rejectCookies() {
+        localStorage.setItem('cookieConsent', 'rejected');
+        document.getElementById('cookie-banner').style.display = 'none';
+    }
 </script>
 </body>
 </html>
