@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
+    <!-- 修复点 1：将 async 修改为 async="async" 防止 XML 报错 -->
+    <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -395,27 +396,27 @@
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- ZH-1713K -->
-            <div class="product" data-cat="pants" onclick="openModal('ZH-1713K', ['ZH-1713K.jpg'], 'ZH-1713K', '$16.00', '200 pcs')">
+            <!-- ZH-1713K 价格修改为 $14.00 -->
+            <div class="product" data-cat="pants" onclick="openModal('ZH-1713K', ['ZH-1713K.jpg'], 'ZH-1713K', '$14.00', '100 pcs')">
                 <img src="ZH-1713K.jpg" alt="Women's jeans ZH-1713K" loading="lazy">
                 <p>ZH-1713K</p>
-                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <div class="product-price">$14.00 / pc <span class="moq">MOQ 100 pcs</span></div>
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- ZH-1770 -->
-            <div class="product" data-cat="pants" onclick="openModal('ZH-1770', ['ZH-1770.jpg'], 'ZH-1770', '$16.00', '200 pcs')">
+            <!-- ZH-1770 价格修改为 $14.00 -->
+            <div class="product" data-cat="pants" onclick="openModal('ZH-1770', ['ZH-1770.jpg'], 'ZH-1770', '$14.00', '100 pcs')">
                 <img src="ZH-1770.jpg" alt="Women's jeans ZH-1770" loading="lazy">
                 <p>ZH-1770</p>
-                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <div class="product-price">$14.00 / pc <span class="moq">MOQ 100 pcs</span></div>
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- ZH-1613D -->
-            <div class="product" data-cat="pants" onclick="openModal('ZH-1613D', ['ZH-1613D.jpg'], 'ZH-1613D', '$16.00', '200 pcs')">
+            <!-- ZH-1613D 价格修改为 $14.00 -->
+            <div class="product" data-cat="pants" onclick="openModal('ZH-1613D', ['ZH-1613D.jpg'], 'ZH-1613D', '$14.00', '100 pcs')">
                 <img src="ZH-1613D.jpg" alt="Women's jeans ZH-1613D" loading="lazy">
                 <p>ZH-1613D</p>
-                <div class="product-price">$16.00 / pc <span class="moq">MOQ 200 pcs</span></div>
+                <div class="product-price">$14.00 / pc <span class="moq">MOQ 100 pcs</span></div>
                 <span class="click-hint">Click to view details</span>
             </div>
         </div>
@@ -423,11 +424,15 @@
         <div style="text-align: center; margin-top: 50px; background: #f8f9fa; padding: 40px 20px; border-radius: 16px; border: 1px solid var(--border);">
             <h3 style="font-size: 24px; font-weight: 700; color: var(--brand-blue); margin-bottom: 15px;">Explore 1000+ Styles in Our Full Catalog</h3>
             <p style="font-size: 16px; color: var(--text-mid); margin-bottom: 25px; max-width: 700px; margin-left: auto; margin-right: auto;">
-                To protect our original designs and copyright, we do not provide direct downloads. Please contact us to get the latest PDF catalog and wholesale pricing.
+                Click the button below to download our latest catalog directly.
             </p>
             <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
+                <!-- 直接下载按钮 -->
+                <a href="https://drive.google.com/uc?export=download&id=1kGDbIAKFWmEVpu_RVVXTnxzo5lfS1D_x" target="_blank" style="background: var(--brand-blue); color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: bold; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(30, 91, 181, 0.3); transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    Download Full Catalog (PDF)
+                </a>
                 <a href="https://wa.me/8613534489365" target="_blank" style="background: #25D366; color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: bold; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3); transition: 0.3s;">Get Catalog via WhatsApp</a>
-                <a href="mailto:shawnlin@laingarments.com?subject=Request for Full Catalog" style="background: var(--brand-blue-dark); color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: bold; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(30, 91, 181, 0.3); transition: 0.3s;">Request Catalog via Email</a>
             </div>
         </div>
     </div>
@@ -437,7 +442,8 @@
     <h2 style="font-size: 2em; margin-bottom: 20px;">Our Factory</h2>
     <p style="margin-bottom: 30px; color: var(--text-mid);">Authentic video of our production line. We welcome factory audits. Factory size: 1,000 sqm | Staff: 50+ workers.</p>
     <div style="display: flex; justify-content: center; margin-top: 20px;">
-        <iframe width="80%" height="450" src="https://www.youtube.com/embed/L7gFldHtffs" title="Factory Tour" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);"></iframe>
+        <!-- 修复点 2：将 allowfullscreen 修改为 allowfullscreen="true" 防止 XML 报错 -->
+        <iframe width="80%" height="450" src="https://www.youtube.com/embed/L7gFldHtffs" title="Factory Tour" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true" loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);"></iframe>
     </div>
 </section>
 
@@ -579,8 +585,14 @@
             <div class="contact-form">
                 <div style="background: #f8f9fa; padding: 50px 30px; border-radius: 16px; border: 1px solid #e0e0e0; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
                     <h3 style="font-size: 24px; margin-bottom: 15px; color: #1e5bb5; font-weight: 700;">Ready to Start Your Project?</h3>
-                    <p style="color: #555; margin-bottom: 35px; font-size: 15px; line-height: 1.6;">Skip the form! Contact our sales manager directly for a faster response and instant catalog.</p>
+                    <p style="color: #555; margin-bottom: 35px; font-size: 15px; line-height: 1.6;">Skip the form! Download our catalog directly or contact our sales manager for a faster response.</p>
                     
+                    <!-- 直接下载按钮 -->
+                    <a href="https://drive.google.com/uc?export=download&id=1kGDbIAKFWmEVpu_RVVXTnxzo5lfS1D_x" target="_blank" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #28a745; color: #fff; padding: 18px 20px; border-radius: 10px; font-size: 16px; font-weight: bold; text-decoration: none; margin-bottom: 20px; transition: 0.3s; box-shadow: 0 6px 15px rgba(40,167,69,0.2);">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        Download Catalog (PDF)
+                    </a>
+
                     <a href="mailto:shawnlin@laingarments.com?subject=Inquiry for Clothing Manufacturing" style="display: flex; align-items: center; justify-content: center; gap: 10px; background: #0d2a5c; color: #fff; padding: 18px 20px; border-radius: 10px; font-size: 16px; font-weight: bold; text-decoration: none; margin-bottom: 20px; transition: 0.3s; box-shadow: 0 6px 15px rgba(13,42,92,0.2);">
                         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
                         Email Us Now
