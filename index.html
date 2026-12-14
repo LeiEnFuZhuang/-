@@ -3,7 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <!-- Google tag (gtag.js) -->
-    <!-- 修复点 1：将 async 修改为 async="async" 防止 XML 报错 -->
     <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
@@ -13,16 +12,14 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!-- ✅ SEO 标签，一字未动 -->
     <title>中国女装服装制造商 | OEM/ODM 工厂 | Laien Garments</title>
     <meta name="description" content="Laien Garments is a leading women's clothing manufacturer in Guangzhou, China. We offer OEM (custom from your tech pack), ODM (modify our 1000+ designs), and ready-to-wear wholesale. Low MOQ, factory-direct.">
     <meta name="keywords" content="China Women's Clothing Manufacturer, OEM Factory, ODM Manufacturer, Guangzhou Apparel Factory, Wholesale Women's Clothing, 中国女装服装制造商, OEM/ODM 工厂, 莱恩服装, 广州女装工厂">
-    
-    <!-- ✅ 已修正：将网址改回带 www 的格式，与服务器保持一致 -->
+
     <link rel="canonical" href="https://www.laingarments.com/">
     <link rel="alternate" hreflang="en" href="https://www.laingarments.com/" />
-<link rel="alternate" hreflang="ru" href="https://www.laingarments.com/ru/" />
-<link rel="alternate" hreflang="x-default" href="https://www.laingarments.com/" />
+    <link rel="alternate" hreflang="ru" href="https://www.laingarments.com/ru/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.laingarments.com/" />
 
     <meta property="og:title" content="Women's Clothing OEM & ODM Manufacturer | Laien Garments">
     <meta property="og:description" content="From your tech packs (OEM) to modifying our 1000+ original designs (ODM). Factory-direct pricing, low MOQ, and fast delivery from our Guangzhou factory.">
@@ -45,7 +42,6 @@
     }
     </script>
 
-    <!-- 新增：工厂视频结构化数据（帮助 Google 识别首页视频） -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -59,7 +55,6 @@
     }
     </script>
 
-    <!-- ===== 俄罗斯市场关键词/结构化数据：追加开始 ===== -->
     <meta name="keywords" content="женская одежда оптом из Китая, производитель женской одежды в Китае, поставщик женской одежды оптом, одежда оптом для магазинов, одежда оптом для Wildberries, одежда оптом для Ozon, платья оптом из Китая, женские костюмы оптом, фабрика женской одежды Гуанчжоу, пошив одежды под своим брендом, минимальный заказ 100 шт, OEM ODM одежда Китай">
     <meta property="og:locale:alternate" content="ru_RU">
 
@@ -82,7 +77,6 @@
       "description": "Производитель женской одежды в Гуанчжоу: платья, костюмы, топы, брюки, юбки. Минимальный заказ от 100 шт., частный лейбл, доставка в Россию, Москву и Санкт-Петербург."
     }
     </script>
-    <!-- ===== 俄罗斯市场关键词/结构化数据：追加结束 ===== -->
 
     <style>
         *{margin:0;padding:0;box-sizing:border-box}
@@ -110,7 +104,6 @@
         
         .hero p{font-size:18px;color:rgba(255, 255, 255, 0.95);margin-bottom:30px;max-width:680px;margin-left:auto;margin-right:auto;position:relative}
         
-        /* 物流横幅 */
         .logistics-banner {
             display: inline-flex;
             align-items: center;
@@ -264,13 +257,18 @@
         .wa-top-left-btn:hover { transform: scale(1.05); background-color: #20b858; }
 
         /* 产品大图弹窗 */
-        #imageModal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:99999; justify-content:center; align-items:center; flex-direction:column; }
-        #modalImg { max-width:90%; max-height:75vh; object-fit:contain; border-radius: 8px;}
+        #imageModal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.9); z-index:99999; justify-content:center; align-items:center; flex-direction:column; padding: 20px;}
+        #modalImg { max-width:90%; max-height:65vh; object-fit:contain; border-radius: 8px;}
         .modal-close { position:absolute; top:20px; right:30px; color:#fff; font-size:40px; cursor:pointer; font-weight:bold; }
-        .modal-nav { position:absolute; top:50%; transform:translateY(-50%); color:#fff; font-size:40px; cursor:pointer; padding:20px; user-select:none;}
+        .modal-nav { position:absolute; top:45%; transform:translateY(-50%); color:#fff; font-size:40px; cursor:pointer; padding:20px; user-select:none;}
         .modal-prev { left:20px; }
         .modal-next { right:20px; }
-        .modal-actions { margin-top: 20px; display:flex; gap:15px; }
+        .modal-actions { margin-top: 15px; display:flex; gap:15px; }
+
+        .modal-thumbs { display:flex; gap:10px; margin-top:12px; flex-wrap:wrap; justify-content:center; }
+        .modal-thumb-btn { padding:8px 16px; border-radius:20px; border:1px solid rgba(255,255,255,0.4); background:rgba(255,255,255,0.1); color:#fff; font-size:13px; cursor:pointer; transition:all .2s; }
+        .modal-thumb-btn:hover, .modal-thumb-btn.active { background:#fff; color:#0d2a5c; font-weight:700; border-color:#fff; }
+        .modal-details { color:#fff; text-align:center; margin-top:12px; font-size:14px; line-height:1.8; background:rgba(255,255,255,0.12); padding:12px 20px; border-radius:10px; max-width:800px; }
 
         @media screen and (max-width: 768px) {
             body { padding: 0; }
@@ -369,7 +367,6 @@
         <div class="services-grid">
             <div class="service-card"><div class="service-icon">👗</div><h3>ODM: 1000+ Original Designs</h3><p>Browse our massive library of 1000+ ready-to-wear designs. We support minor customizations like changing fabrics, colors, and adding your private labels.</p></div>
             <div class="service-card"><div class="service-icon">✂️</div><h3>OEM: Custom Manufacturing</h3><p>Have your own designs? Send us your tech packs, sketches, or reference samples. We produce them exactly to your specifications in our own factory.</p></div>
-            <!-- 悄悄埋入 Indie Brands 关键词 -->
             <div class="service-card"><div class="service-icon">🎯</div><h3>Low MOQ for Indie Brands</h3><p>Starting from 100 pcs per style/color. Ideal for emerging indie brands, test orders, and low-inventory-risk operations for both OEM and ODM.</p></div>
             <div class="service-card"><div class="service-icon">🏭</div><h3>Factory Direct Pricing</h3><p>Skip the middlemen. Get the most competitive wholesale prices directly from our own production lines in Guangzhou.</p></div>
             <div class="service-card"><div class="service-icon">✅</div><h3>Strict Quality Control</h3><p>AQL 2.5 inspection standard with three-stage QC: incoming fabric, in-line, and final inspection before packing.</p></div>
@@ -395,10 +392,17 @@
             <button class="cat-btn" onclick="filter('pants')">Pants</button>
         </div>
 
-        <!-- 产品网格开始 -->
         <div class="grid">
+
+            <!-- 新增：款式 0081（主图+2张细节图） -->
+            <div class="product" data-cat="dress" onclick="openModal('0081', ['0081.jpg', '0081-2.jpg', '0081-3.jpg'], '0081', '¥40 RMB (~$5.60)', '100 pcs', '面料 Fabric: 涤纶+氨纶 (Polyester + Spandex) | 尺码 Sizes: XS-XL | 克重 Weight: 330g | 批发价 Factory Price: ¥40 RMB/件 (~$5.60) | 起订量 MOQ: 100件 | 样品费 Sample Fee: ¥350 RMB (~$50, 大货可退/refundable)')">
+                <img src="0081.jpg" alt="Style 0081 Main View" loading="lazy">
+                <p>0081</p>
+                <div class="product-price">¥40 RMB (~$5.60) / pc <span class="moq">MOQ 100 pcs | Sample: ¥350 (~$50) | XS-XL | 330g</span></div>
+                <span class="click-hint">Click to view 3 images & specs</span>
+            </div>
             
-            <!-- 新增：波点单肩套装 01961 -->
+            <!-- 波点单肩套装 01961 -->
             <div class="product" data-cat="dress" onclick="openModal('01961', ['01961.jpg'], '01961 (Woven)', '$5.50', '100 pcs')">
                 <img src="01961.jpg" alt="Polka Dot One-Shoulder Set 01961" loading="lazy">
                 <p>01961 (Woven)</p>
@@ -406,7 +410,7 @@
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- 新增：缎面款式 A01292 (SU01) -->
+            <!-- 缎面款式 A01292 (SU01) -->
             <div class="product" data-cat="dress" onclick="openModal('A01292', ['A01292.jpg', 'A01292-2.jpg', 'A01292-3.jpg'], 'A01292 (SU01)', '$6.80', '100 pcs')">
                 <img src="A01292.jpg" alt="Premium Satin Set A01292" loading="lazy">
                 <p>A01292 (SU01)</p>
@@ -438,7 +442,7 @@
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- ZH-1713K 价格修改为 $14.00 -->
+            <!-- ZH-1713K -->
             <div class="product" data-cat="pants" onclick="openModal('ZH-1713K', ['ZH-1713K.jpg'], 'ZH-1713K', '$14.00', '100 pcs')">
                 <img src="ZH-1713K.jpg" alt="Women's jeans ZH-1713K" loading="lazy">
                 <p>ZH-1713K</p>
@@ -446,7 +450,7 @@
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- ZH-1770 价格修改为 $14.00 -->
+            <!-- ZH-1770 -->
             <div class="product" data-cat="pants" onclick="openModal('ZH-1770', ['ZH-1770.jpg'], 'ZH-1770', '$14.00', '100 pcs')">
                 <img src="ZH-1770.jpg" alt="Women's jeans ZH-1770" loading="lazy">
                 <p>ZH-1770</p>
@@ -454,7 +458,7 @@
                 <span class="click-hint">Click to view details</span>
             </div>
 
-            <!-- ZH-1613D 价格修改为 $14.00 -->
+            <!-- ZH-1613D -->
             <div class="product" data-cat="pants" onclick="openModal('ZH-1613D', ['ZH-1613D.jpg'], 'ZH-1613D', '$14.00', '100 pcs')">
                 <img src="ZH-1613D.jpg" alt="Women's jeans ZH-1613D" loading="lazy">
                 <p>ZH-1613D</p>
@@ -462,12 +466,9 @@
                 <span class="click-hint">Click to view details</span>
             </div>
         </div>
-        <!-- 产品网格结束 -->
 
-        <!-- ================= 醒目的现货横幅与目录下载区 ================= -->
         <div style="text-align: center; margin-top: 50px; background: #ffffff; padding: 40px 20px; border-radius: 16px; border: 1px solid var(--border); box-shadow: 0 10px 30px rgba(0,0,0,0.05);">
             
-            <!-- 现货大横幅 -->
             <div style="background: linear-gradient(90deg, #ff3b30, #ff9500); color: white; padding: 30px 20px; border-radius: 12px; margin-bottom: 30px; box-shadow: 0 8px 20px rgba(255, 59, 48, 0.3);">
                 <h3 style="font-size: 32px; font-weight: 900; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; text-shadow: 1px 1px 3px rgba(0,0,0,0.2);">
                     🔥 IN-STOCK JEANS! (现货牛仔裤)
@@ -475,7 +476,6 @@
                 <p style="font-size: 18px; font-weight: bold; margin-bottom: 15px;">
                     Ready to Ship (极速发货) | No MOQ required for stock items!
                 </p>
-                <!-- 尺码信息 -->
                 <p style="font-size: 22px; font-weight: 900; color: #fff; margin-bottom: 25px; background: rgba(0,0,0,0.2); display: inline-block; padding: 8px 20px; border-radius: 30px; letter-spacing: 1px;">
                     📏 Available Sizes: US 0 / 2 / 4 / 6 / 8 / 10
                 </p>
@@ -494,19 +494,16 @@
             </p>
             
             <div style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;">
-                <!-- 按钮 2: 开衫外套 -->
                 <a href="https://drive.google.com/uc?export=download&id=1cs3ucn5LYyQE7AcfV3sD0F7azQOeWU1u" target="_blank" style="background: #28a745; color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: 900; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(40, 167, 69, 0.3); transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
                     Download Cardigans Catalog
                 </a>
                 
-                <!-- 按钮 3: 连衣裙/套装 -->
                 <a href="https://drive.google.com/uc?export=download&id=16KX7XgWfdinPyH1FVNObRNYXYLo7m9Iu" target="_blank" style="background: #6f42c1; color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: 900; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(111, 66, 193, 0.3); transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
                     Download Dresses & Sets Catalog
                 </a>
 
-                <!-- 按钮 4: 连衣裙+上衣（文件夹） -->
                 <a href="https://drive.google.com/drive/folders/1Qz_O5zc51n8rKinpCMxqOi832hlH1dF5?usp=sharing" target="_blank" rel="noopener" style="background: #e83e8c; color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: 900; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(232, 62, 140, 0.3); transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"></path>
@@ -514,7 +511,6 @@
                     Download Dresses & Tops Folder
                 </a>
 
-                <!-- 按钮 5: 连衣裙+上衣（单文件） -->
                 <a href="https://drive.google.com/file/d/1sKn1npkFxeivWh1GP4k52-N-JGkPzFIX/view?usp=sharing" target="_blank" rel="noopener" style="background: #fd7e14; color: #fff; padding: 15px 30px; border-radius: 8px; font-weight: 900; font-size: 16px; text-decoration: none; box-shadow: 0 4px 12px rgba(253, 126, 20, 0.3); transition: 0.3s; display: inline-flex; align-items: center; gap: 8px;">
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
@@ -524,7 +520,6 @@
                 </a>
             </div>
         </div>
-        <!-- ================= 横幅结束 ================= -->
 
     </div>
 </section>
@@ -533,7 +528,6 @@
     <h2 style="font-size: 2em; margin-bottom: 20px;">Our Factory</h2>
     <p style="margin-bottom: 30px; color: var(--text-mid);">Authentic video of our production line. We welcome factory audits. Factory size: 1,000 sqm | Staff: 50+ workers.</p>
     <div style="display: flex; justify-content: center; margin-top: 20px;">
-        <!-- 修复点 2：将 allowfullscreen 修改为 allowfullscreen="true" 防止 XML 报错 -->
         <iframe width="80%" height="450" src="https://www.youtube.com/embed/L7gFldHtffs" title="Factory Tour" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="true" loading="lazy" style="border-radius: 8px; box-shadow: 0 4px 16px rgba(0,0,0,0.1);"></iframe>
     </div>
 </section>
@@ -614,7 +608,6 @@
             <h2>关于莱恩服装 (About Laien Garments)</h2>
             <p><strong>莱恩服装 (Laien Garments)</strong> 是一家位于中国广州的资深<strong>中国女装服装制造商</strong>。作为一家垂直整合型的 <strong>OEM/ODM 工厂</strong>，我们拥有完整的生产线，致力于为全球精品店、新兴品牌和成熟企业提供高品质的女装制造服务。</p>
             <p>我们的核心优势在于将庞大的原创设计库与灵活的制造能力相结合。如果您有自己设计的图纸或样衣，我们的 <strong>OEM 代工服务</strong>可以严格按照您的规格进行生产；如果您希望快速上架，我们的 <strong>ODM 贴牌服务</strong>提供 1000+ 现货款式，并支持更换面料、颜色和定制您的专属水洗标及吊牌。</p>
-            <!-- 悄悄埋入新关键词，不影响主标题 -->
             <p>As a professional <strong>Women's Clothing Manufacturer in China</strong>, our OEM/ODM factory in Guangzhou ensures strict quality control (AQL 2.5) and fast turnaround. Whether you are looking for a <strong>low MOQ clothing supplier for indie brands</strong>, custom apparel manufacturing, or ready-to-wear wholesale, we are your reliable partner.</p>
             <p style="margin-top: 25px; text-align: center; font-size: 16px;">
                 👉 Read our latest guide: <a href="blog-low-moq-manufacturer.html">How to Find a Reliable Low MOQ Clothing Manufacturer in China</a>
@@ -677,7 +670,6 @@
                     <h3 style="font-size: 24px; margin-bottom: 15px; color: #1e5bb5; font-weight: 700;">Ready to Start Your Project?</h3>
                     <p style="color: #555; margin-bottom: 15px; font-size: 15px; line-height: 1.6;">Skip the form! Download our catalogs directly or contact our sales manager for a faster response.</p>
                     
-                    <!-- 醒目的现货牛仔裤下载 -->
                     <p style="font-size: 14px; color: #ff3b30; font-weight: bold; margin-bottom: 8px; background: #ffeeee; display: inline-block; padding: 4px 12px; border-radius: 15px;">
                         🔥 In-Stock Sizes: US 0 / 2 / 4 / 6 / 8 / 10
                     </p>
@@ -687,24 +679,20 @@
                     </a>
 
                     <div style="display: flex; gap: 10px; margin-bottom: 10px;">
-                        <!-- 开衫下载 -->
                         <a href="https://drive.google.com/uc?export=download&id=1cs3ucn5LYyQE7AcfV3sD0F7azQOeWU1u" target="_blank" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; background: #28a745; color: #fff; padding: 15px 10px; border-radius: 10px; font-size: 14px; font-weight: 900; text-decoration: none; transition: 0.3s; box-shadow: 0 6px 15px rgba(40,167,69,0.2);">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
                             Cardigans
                         </a>
-                        <!-- 连衣裙/套装下载 -->
                         <a href="https://drive.google.com/uc?export=download&id=16KX7XgWfdinPyH1FVNObRNYXYLo7m9Iu" target="_blank" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; background: #6f42c1; color: #fff; padding: 15px 10px; border-radius: 10px; font-size: 14px; font-weight: 900; text-decoration: none; transition: 0.3s; box-shadow: 0 6px 15px rgba(111,66,193,0.2);">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
                             Dresses/Sets
                         </a>
                     </div>
                     <div style="display: flex; gap: 10px; margin-bottom: 20px;">
-                        <!-- 新增：连衣裙+上衣（文件夹） -->
                         <a href="https://drive.google.com/drive/folders/1Qz_O5zc51n8rKinpCMxqOi832hlH1dF5?usp=sharing" target="_blank" rel="noopener" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; background: #e83e8c; color: #fff; padding: 15px 10px; border-radius: 10px; font-size: 14px; font-weight: 900; text-decoration: none; transition: 0.3s; box-shadow: 0 6px 15px rgba(232,62,140,0.2);">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"></path></svg>
                             Dresses & Tops (Folder)
                         </a>
-                        <!-- 新增：连衣裙+上衣（单文件） -->
                         <a href="https://drive.google.com/file/d/1sKn1npkFxeivWh1GP4k52-N-JGkPzFIX/view?usp=sharing" target="_blank" rel="noopener" style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; background: #fd7e14; color: #fff; padding: 15px 10px; border-radius: 10px; font-size: 14px; font-weight: 900; text-decoration: none; transition: 0.3s; box-shadow: 0 6px 15px rgba(253,126,20,0.2);">
                             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline></svg>
                             Dresses & Tops (PDF)
@@ -751,7 +739,7 @@
     </div>
 </footer>
 
-<!-- ===== 俄罗斯市场俄语内容区块：追加开始 ===== -->
+<!-- 俄罗斯市场俄语内容区块 -->
 <section lang="ru" style="padding:50px 20px;background:#fff;border-top:1px solid #e8e8e8;">
   <div style="max-width:900px;margin:0 auto;color:#555;font-size:15px;line-height:1.8;">
     <h2 style="font-size:26px;color:#1a1a1a;text-align:center;margin-bottom:18px;font-weight:700;">
@@ -770,7 +758,6 @@
     </p>
   </div>
 </section>
-<!-- ===== 俄罗斯市场俄语内容区块：追加结束 ===== -->
 
 <a href="https://wa.me/8613534489365" target="_blank" class="wa-top-left-btn">
     <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
@@ -806,6 +793,8 @@
     <span class="modal-nav modal-prev" onclick="changeModalImg(-1)">&#10094;</span>
     <img id="modalImg" src="" alt="Product Detail">
     <span class="modal-nav modal-next" onclick="changeModalImg(1)">&#10095;</span>
+    <div id="modalThumbs" class="modal-thumbs"></div>
+    <div id="modalDetails" class="modal-details"></div>
     <div class="modal-actions">
         <a id="modalEmail" href="" class="btn btn-dark" style="padding: 12px 24px; font-size: 12px;">Email Inquiry</a>
         <a id="modalWa" href="" target="_blank" class="btn" style="background:#25D366; color:#fff; padding: 12px 24px; font-size: 12px; border:none;">WhatsApp</a>
@@ -889,7 +878,27 @@
     let currentImgIndex = 0;
     let currentCode = '';
 
-    function openModal(code, imgs, name, price, moq) {
+    function renderThumbs() {
+        const thumbs = document.getElementById('modalThumbs');
+        thumbs.innerHTML = '';
+        if (currentImgs.length <= 1) return;
+        currentImgs.forEach(function(src, idx) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'modal-thumb-btn' + (idx === currentImgIndex ? ' active' : '');
+            b.textContent = idx === 0 ? '主图 Main' : '细节图 Detail ' + idx;
+            b.onclick = function() { jumpModalImg(idx); };
+            thumbs.appendChild(b);
+        });
+    }
+
+    function jumpModalImg(idx) {
+        currentImgIndex = idx;
+        document.getElementById('modalImg').src = currentImgs[currentImgIndex];
+        renderThumbs();
+    }
+
+    function openModal(code, imgs, name, price, moq, specs) {
         currentCode = code;
         currentImgs = imgs;
         currentImgIndex = 0;
@@ -898,6 +907,7 @@
         const modalImg = document.getElementById('modalImg');
         const emailBtn = document.getElementById('modalEmail');
         const waBtn = document.getElementById('modalWa');
+        const detailsBox = document.getElementById('modalDetails');
         
         modalImg.src = imgs[0];
         
@@ -911,11 +921,21 @@
             nextBtn.style.display = 'block';
         }
 
+        renderThumbs();
+
+        if (specs) {
+            detailsBox.style.display = 'block';
+            detailsBox.innerHTML = '<strong>款号 Style: ' + code + '</strong><br>' + specs;
+        } else {
+            detailsBox.style.display = 'none';
+            detailsBox.innerHTML = '';
+        }
+
         const subject = encodeURIComponent(`Inquiry for Style ${code}`);
-        const body = encodeURIComponent(`Hi, I am interested in style ${code} (${price}, MOQ ${moq}). Please send me more details.`);
+        const body = encodeURIComponent(`Hi, I am interested in style ${code} (${price}, MOQ ${moq}). ${specs || ''} Please send me more details.`);
         emailBtn.href = `mailto:shawnlin@laingarments.com?subject=${subject}&body=${body}`;
         
-        const waText = encodeURIComponent(`Hi, I am interested in style ${code}. Please confirm availability and shipping to my country.`);
+        const waText = encodeURIComponent(`Hi, I am interested in style ${code} (${price}, MOQ ${moq}). ${specs || ''} Please confirm availability and shipping.`);
         waBtn.href = `https://wa.me/8613534489365?text=${waText}`;
 
         modal.style.display = 'flex';
@@ -931,6 +951,7 @@
         if (currentImgs.length <= 1) return;
         currentImgIndex = (currentImgIndex + dir + currentImgs.length) % currentImgs.length;
         document.getElementById('modalImg').src = currentImgs[currentImgIndex];
+        renderThumbs();
     }
 
     document.getElementById('imageModal').addEventListener('click', function(e) {
