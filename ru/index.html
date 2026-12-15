@@ -76,8 +76,8 @@
         .nav-links a.active{color:var(--brand-blue)}
         .hero{background:linear-gradient(135deg, #1e5bb5 0%, #0d2a5c 100%);padding:80px 0 60px;text-align:center;color:#ffffff;position:relative;overflow:hidden}
         .hero h1{font-size:48px;font-weight:700;margin-bottom:20px;letter-spacing:-1.5px;line-height:1.15;position:relative;color:#ffffff}
-        .hero p{font-size:18px;color:rgba(255,255,255,0.95);margin-bottom:30px;max-width:680px;margin-left:auto;margin-right:auto;position:relative}
-        .logistics-banner{display:inline-flex;align-items:center;justify-content:center;gap:24px;background:rgba(255,255,255,0.1);border:2px solid #d4af37;border-radius:12px;padding:15px 30px;margin:0 auto 35px;font-size:18px;color:#fff;font-weight:700;text-shadow:1px 1px 3px rgba(0,0,0,0.3);flex-wrap:wrap;box-shadow:0 4px 15px rgba(0,0,0,0.2)}
+        .hero p{font-size:18px;color:rgba(255, 255, 255, 0.95);margin-bottom:30px;max-width:680px;margin-left:auto;margin-right:auto;position:relative}
+        .logistics-banner{display:inline-flex;align-items:center;justify-content:center;gap:24px;background:rgba(255,255,255,0.1);border:2px solid #d4af37;border-radius:12px;padding:15px 30px;margin:0 auto 35px;font-size:18px;color:#fff;font-weight:700;text-shadow:1px 1px 3px rgba(0,0,0,0.3);flex-wrap:wrap;box-shadow:0 4px 15px rgba(0,0,0,0.2);}
         .logistics-item{display:flex;align-items:center;gap:10px}
         .logistics-item span{color:#f7e3a1}
         .hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;position:relative}
@@ -176,13 +176,17 @@
         #kefu-tip{position:absolute;top:-40px;left:50%;transform:translateX(-50%);background:#222;color:#fff;padding:6px 14px;border-radius:6px;font-size:12px;white-space:nowrap;opacity:0;transition:opacity .3s;pointer-events:none;font-weight:500}
         .wa-top-left-btn{position:fixed;top:80px;left:20px;z-index:9999;background-color:#25D366;color:white;padding:12px 24px;border-radius:30px;display:flex;align-items:center;gap:8px;box-shadow:0 4px 15px rgba(37,211,102,0.4);font-weight:bold;font-size:16px;text-decoration:none;transition:all 0.3s ease}
         .wa-top-left-btn:hover{transform:scale(1.05);background-color:#20b858}
-        #imageModal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:99999;justify-content:center;align-items:center;flex-direction:column}
-        #modalImg{max-width:90%;max-height:75vh;object-fit:contain;border-radius:8px}
+        #imageModal{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);z-index:99999;justify-content:center;align-items:center;flex-direction:column;padding:20px}
+        #modalImg{max-width:90%;max-height:65vh;object-fit:contain;border-radius:8px}
         .modal-close{position:absolute;top:20px;right:30px;color:#fff;font-size:40px;cursor:pointer;font-weight:bold}
-        .modal-nav{position:absolute;top:50%;transform:translateY(-50%);color:#fff;font-size:40px;cursor:pointer;padding:20px;user-select:none}
+        .modal-nav{position:absolute;top:45%;transform:translateY(-50%);color:#fff;font-size:40px;cursor:pointer;padding:20px;user-select:none}
         .modal-prev{left:20px}
         .modal-next{right:20px}
-        .modal-actions{margin-top:20px;display:flex;gap:15px}
+        .modal-actions{margin-top:15px;display:flex;gap:15px}
+        .modal-thumbs{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;justify-content:center}
+        .modal-thumb-btn{padding:8px 16px;border-radius:20px;border:1px solid rgba(255,255,255,0.4);background:rgba(255,255,255,0.1);color:#fff;font-size:13px;cursor:pointer;transition:all .2s}
+        .modal-thumb-btn:hover,.modal-thumb-btn.active{background:#fff;color:#0d2a5c;font-weight:700;border-color:#fff}
+        .modal-details{color:#fff;text-align:center;margin-top:12px;font-size:14px;line-height:1.8;background:rgba(255,255,255,0.12);padding:12px 20px;border-radius:10px;max-width:800px}
         @media screen and (max-width:768px){
             body{padding:0}
             .container{padding:0 15px}
@@ -303,48 +307,72 @@
         </div>
 
         <div class="grid">
+
+            <!-- 0081 -->
+            <div class="product" data-cat="dress" onclick="openModal('0081', ['/0081.jpg', '/0081-2.jpg', '/0081-3.jpg'], '0081', '40 юаней (~$5.60)', '100 шт.', 'Ткань: полиэстер + эластан (涤纶+氨纶) | Размеры: XS-XL | Плотность: 330 г | Оптовая цена: 40 юаней/шт. (~$5.60) | MOQ: 100 шт. | Образец: 350 юаней (~$50, возвращается при заказе партии)')">
+                <img src="/0081.jpg" alt="Модель 0081" loading="lazy">
+                <p>0081</p>
+                <div class="product-price">¥40 RMB (~$5.60) / шт. <span class="moq">MOQ 100 шт. | Образец: ¥350 (~$50) | XS-XL | 330 г</span></div>
+                <span class="click-hint">Нажмите, чтобы посмотреть 3 фото и характеристики</span>
+            </div>
+
+            <!-- 02141 -->
+            <div class="product" data-cat="dress" onclick="openModal('02141', ['/02141.jpg'], '02141', '46 юаней (~$6.40)', '100 шт.', 'Ткань: полиэстер + эластан (涤纶+氨纶) | Размеры: XS-XL | Стиль: вечернее платье (礼服款式) | Оптовая цена: 46 юаней/шт. (~$6.40) | MOQ: 100 шт. | Образец: 350 юаней (~$50, возвращается при заказе партии)')">
+                <img src="/02141.jpg" alt="Модель 02141 вечернее платье" loading="lazy">
+                <p>02141 (Вечернее платье)</p>
+                <div class="product-price">¥46 RMB (~$6.40) / шт. <span class="moq">MOQ 100 шт. | Образец: ¥350 (~$50) | XS-XL</span></div>
+                <span class="click-hint">Нажмите для подробностей</span>
+            </div>
+
             <div class="product" data-cat="dress" onclick="openModal('01961', ['/01961.jpg'], '01961 (Woven)', '$5.50', '100 шт.')">
                 <img src="/01961.jpg" alt="Комплект в горошек 01961" loading="lazy">
                 <p>01961 (Woven)</p>
                 <div class="product-price">$5.50 / шт. <span class="moq">MOQ 100 шт. | Образец: $50</span></div>
                 <span class="click-hint">Нажмите для подробностей</span>
             </div>
+
             <div class="product" data-cat="dress" onclick="openModal('A01292', ['/A01292.jpg', '/A01292-2.jpg', '/A01292-3.jpg'], 'A01292 (SU01)', '$6.80', '100 шт.')">
                 <img src="/A01292.jpg" alt="Атласный комплект A01292" loading="lazy">
                 <p>A01292 (SU01)</p>
                 <div class="product-price">$6.80 / шт. <span class="moq">MOQ 100 шт.</span></div>
                 <span class="click-hint">3 фото</span>
             </div>
+
             <div class="product" data-cat="top" onclick="openModal('FG-001', ['/FG-001.jpg'], 'FG-001', '$4.50 - $5.50', '500 шт.')">
                 <img src="/FG-001.jpg" alt="Топ FG-001" loading="lazy">
                 <p>FG-001</p>
                 <div class="product-price">$4.50 - $5.50 / шт. <span class="moq">MOQ 500 шт.</span></div>
                 <span class="click-hint">Нажмите для подробностей</span>
             </div>
+
             <div class="product" data-cat="top" onclick="openModal('FG-002', ['/FG-002.jpg'], 'FG-002', '$5.00 - $6.00', '100 шт.')">
                 <img src="/FG-002.jpg" alt="Топ FG-002" loading="lazy">
                 <p>FG-002</p>
                 <div class="product-price">$5.00 - $6.00 / шт. <span class="moq">MOQ 100 шт.</span></div>
                 <span class="click-hint">Нажмите для подробностей</span>
             </div>
+
             <div class="product" data-cat="dress" onclick="openModal('ZUO-02', ['/zuo-02.jpg'], 'ZUO-02', '$5.50', '100 шт.')">
                 <img src="/zuo-02.jpg" alt="Платье ZUO-02" loading="lazy">
                 <p>ZUO-02</p>
                 <div class="product-price">$5.50 / шт. <span class="moq">MOQ 100 шт.</span></div>
                 <span class="click-hint">Нажмите для подробностей</span>
             </div>
+
             <div class="product" data-cat="pants" onclick="openModal('ZH-1713K', ['/ZH-1713K.jpg'], 'ZH-1713K', '$14.00', '100 шт.')">
                 <img src="/ZH-1713K.jpg" alt="Джинсы ZH-1713K" loading="lazy">
                 <p>ZH-1713K</p>
                 <div class="product-price">$14.00 / шт. <span class="moq">MOQ 100 шт.</span></div>
                 <span class="click-hint">Нажмите для подробностей</span>
             </div>
+
             <div class="product" data-cat="pants" onclick="openModal('ZH-1770', ['/ZH-1770.jpg'], 'ZH-1770', '$14.00', '100 шт.')">
                 <img src="/ZH-1770.jpg" alt="Джинсы ZH-1770" loading="lazy">
                 <p>ZH-1770</p>
                 <div class="product-price">$14.00 / шт. <span class="moq">MOQ 100 шт.</span></div>
                 <span class="click-hint">Нажмите для подробностей</span>
             </div>
+
             <div class="product" data-cat="pants" onclick="openModal('ZH-1613D', ['/ZH-1613D.jpg'], 'ZH-1613D', '$14.00', '100 шт.')">
                 <img src="/ZH-1613D.jpg" alt="Джинсы ZH-1613D" loading="lazy">
                 <p>ZH-1613D</p>
@@ -555,6 +583,8 @@
     <span class="modal-nav modal-prev" onclick="changeModalImg(-1)">&#10094;</span>
     <img id="modalImg" src="" alt="Детали товара">
     <span class="modal-nav modal-next" onclick="changeModalImg(1)">&#10095;</span>
+    <div id="modalThumbs" class="modal-thumbs"></div>
+    <div id="modalDetails" class="modal-details"></div>
     <div class="modal-actions">
         <a id="modalEmail" href="" class="btn btn-dark" style="padding:12px 24px;font-size:12px;">Email-запрос</a>
         <a id="modalWa" href="" target="_blank" class="btn" style="background:#25D366;color:#fff;padding:12px 24px;font-size:12px;border:none;">WhatsApp</a>
@@ -638,7 +668,27 @@
     let currentImgIndex = 0;
     let currentCode = '';
 
-    function openModal(code, imgs, name, price, moq) {
+    function renderThumbs() {
+        const thumbs = document.getElementById('modalThumbs');
+        thumbs.innerHTML = '';
+        if (currentImgs.length <= 1) return;
+        currentImgs.forEach(function(src, idx) {
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.className = 'modal-thumb-btn' + (idx === currentImgIndex ? ' active' : '');
+            b.textContent = idx === 0 ? 'Главное фото' : 'Детали ' + idx;
+            b.onclick = function() { jumpModalImg(idx); };
+            thumbs.appendChild(b);
+        });
+    }
+
+    function jumpModalImg(idx) {
+        currentImgIndex = idx;
+        document.getElementById('modalImg').src = currentImgs[currentImgIndex];
+        renderThumbs();
+    }
+
+    function openModal(code, imgs, name, price, moq, specs) {
         currentCode = code;
         currentImgs = imgs;
         currentImgIndex = 0;
@@ -646,6 +696,7 @@
         const modalImg = document.getElementById('modalImg');
         const emailBtn = document.getElementById('modalEmail');
         const waBtn = document.getElementById('modalWa');
+        const detailsBox = document.getElementById('modalDetails');
         modalImg.src = imgs[0];
         const prevBtn = document.querySelector('.modal-prev');
         const nextBtn = document.querySelector('.modal-next');
@@ -656,10 +707,18 @@
             prevBtn.style.display = 'block';
             nextBtn.style.display = 'block';
         }
+        renderThumbs();
+        if (specs) {
+            detailsBox.style.display = 'block';
+            detailsBox.innerHTML = '<strong>Модель: ' + code + '</strong><br>' + specs;
+        } else {
+            detailsBox.style.display = 'none';
+            detailsBox.innerHTML = '';
+        }
         const subject = encodeURIComponent(`Запрос по модели ${code}`);
-        const body = encodeURIComponent(`Здравствуйте, меня интересует модель ${code} (${price}, MOQ ${moq}). Пришлите, пожалуйста, подробности.`);
+        const body = encodeURIComponent(`Здравствуйте, меня интересует модель ${code} (${price}, MOQ ${moq}). ${specs || ''} Пришлите, пожалуйста, подробности.`);
         emailBtn.href = `mailto:shawnlin@laingarments.com?subject=${subject}&body=${body}`;
-        const waText = encodeURIComponent(`Здравствуйте, меня интересует модель ${code}. Подскажите наличие и доставку.`);
+        const waText = encodeURIComponent(`Здравствуйте, меня интересует модель ${code} (${price}, MOQ ${moq}). ${specs || ''} Подскажите наличие и доставку.`);
         waBtn.href = `https://wa.me/8613534489365?text=${waText}`;
         modal.style.display = 'flex';
         document.body.style.overflow = 'hidden';
@@ -674,6 +733,7 @@
         if (currentImgs.length <= 1) return;
         currentImgIndex = (currentImgIndex + dir + currentImgs.length) % currentImgs.length;
         document.getElementById('modalImg').src = currentImgs[currentImgIndex];
+        renderThumbs();
     }
 
     document.getElementById('imageModal').addEventListener('click', function(e) {
